@@ -1,0 +1,11 @@
+{
+  "name": "frontline-signal",
+  "private": true,
+  "scripts": {
+    "build": "sh build.sh",
+    "test": "sh build.sh && sh harness.sh && node test.cjs && node checkroom.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}

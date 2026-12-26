@@ -1,0 +1,26 @@
+.DS_Store
+*.app/
+Harness/
+node_modules/
+Before*/
+Original/
+Signal.iconset/
+*.png
+!menu.png
+!preview.png
+# Older local prototypes and one-time generation scripts
+art.py
+badge.js
+campaign.html
+cartoon.js
+check.cjs
+expand.py
+first-edition.html
+icon.js
+integrate.py
+menu.html
+menuFix.py
+relay.txt
+rooms.js
+visual.cjs
+webhost.js
